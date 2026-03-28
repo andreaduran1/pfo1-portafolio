@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epilogue:wght@900&amp;family=Space+Grotesk:wght@400;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <title>Andrea | Portafolio Personal</title>
+  </head>
+  <body class="fondo-punteado">
+    <header class="encabezado-fijo">
+      <div class="logo">MI PORTAFOLIO</div>
+      <!-- TODO: Agregar un menu hamburguesa para la navegacion mobile -->
+      <nav>
+        <ul class="menu-navegacion">
+          <li><a href="#sobre-mi" class="enlace-nav activo">Sobre mí</a></li>
+          <li><a href="#tarjetas" class="enlace-nav">Proyectos</a></li>
+          <li><a href="#habilidades" class="enlace-nav">Habilidades</a></li>
+        </ul>
+      </nav>
+      <button class="boton-primario boton-pequeno animacion-rebote">
+        <a href="#contacto">¡HABLEMOS!</a>
+      </button>
+    </header>
+    <main class="contenedor-principal">
+      <!-- SECCION SOBRE MI -->
+      <section id="sobre-mi" class="seccion-hero">
+        <!-- Esta seccion cuenta intereses y metas que tengo. -->
+        <div class="hero-texto">
+          <span>¡En Producción!</span>
+          <h1 class="titulo">
+            HOLA, SOY <span class="texto-rojo">ANDREA</span>
+          </h1>
+          <div class="parrafo-vintage">
+            <p>
+              Soy estudiante avanzada de la
+              <strong>Tecnicatura en Desarrollo de Software</strong>. Cuento con
+              una formación previa en Artes Visuales y Diseño Gráfico, lo que me
+              permite aportar una mirada artística a la construcción de código.
+            </p>
+            <br />
+            <p>
+              <strong>Mis Intereses:</strong><br />
+              Me especializo en el desarrollo frontend y el diseño de interfaces
+              (UX/UI). Actualmente exploro las posibilidades de la
+              <strong>Inteligencia Artificial</strong>
+              aplicada a la automatización y la creación de herramientas
+              digitales innovadoras.
+            </p>
+            <br />
+            <p>
+              <strong>Mi Misión:</strong><br />
+              Mi objetivo como desarrolladora es diseñar soluciones tecnológicas
+              que optimicen las tareas cotidianas, utilizando la programación
+              como una herramienta aliada para resolver problemáticas reales de
+              manera eficiente.
+            </p>
+          </div>
+        </div>
+        <!-- Imagen generada con IA a partir de una foto propia -->
+        <div class="hero-imagen">
+          <div class="marco-avatar">
+            <img src="img/avatar.jpg" alt="Avatar" class="foto-avatar" />
+          </div>
+        </div>
+      </section>
+      <!-- SECCION PROYECTOS REALIZADOS -->
+      <section id="tarjetas" class="seccion-proyectos">
+        <!-- TODO: Agregar link a los proyectos y/o una pantalla adicional con detalle de los mismos -->
+        <h2 class="titulo-seccion">PROYECTOS REALIZADOS</h2>
+        <div class="grilla-proyectos">
+          <article class="tarjeta-proyecto borde-dibujado">
+            <div class="tarjeta-visual">
+              <img
+                src="img/DAM.png"
+                alt="Captura de pantalla Aplicación Móvil Club Deportivo"
+              />
+            </div>
+            <h3 class="tarjeta-titulo">Gestión Club Deportivo</h3>
+            <p class="etiqueta-tecnica">Kotlin | Android Studio</p>
+            <p class="parrafo-vintage">
+              Aplicación móvil para la gestión integral de socios y cobros.
+              Permite la administración de cuotas mensuales, avisos de mora vía
+              email y control de actividades para no socios, optimizando la
+              administración diaria del club.
+            </p>
+          </article>
+          <article class="tarjeta-proyecto borde-dibujado">
+            <div class="tarjeta-visual">
+              <img
+                src="img/SePrice.png"
+                alt="Prototipo Figma Sistema Clínica SePrice"
+              />
+            </div>
+            <h3 class="tarjeta-titulo">Clínica SePrice</h3>
+            <p class="etiqueta-tecnica">UI/UX Design | Figma</p>
+            <p class="parrafo-vintage">
+              Prototipado de un sistema de gestión clínica centrado en el
+              circuito de turnos. El diseño abarca desde la recepción del
+              paciente hasta la atención profesional y carga de datos,
+              priorizando la fluidez del proceso administrativo.
+            </p>
+          </article>
+        </div>
+      </section>
+      <!-- SECCION HABILIDADES -->
+      <section id="habilidades" class="seccion-habilidades">
+        <h2 class="titulo-seccion texto-rojo">HABILIDADES E INTERESES</h2>
+        <div class="contenedor-tabla borde-dibujado tarjeta-desplazada">
+          <table class="tabla-vintage">
+            <thead>
+              <tr>
+                <th>Categoría</th>
+                <th>Tecnologías / Intereses</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td rowspan="4" class="columna-categoria">Dominio Técnico</td>
+                <td>Vue.js / Nuxt.js</td>
+              </tr>
+              <tr>
+                <td>Figma</td>
+              </tr>
+              <tr>
+                <td>Java (Spring Boot)</td>
+              </tr>
+              <tr>
+                <td>SQL</td>
+              </tr>
+              <tr>
+                <td rowspan="3" class="columna-categoria">En Aprendizaje</td>
+                <td>IA Agents / Automatización</td>
+              </tr>
+              <tr>
+                <td>React</td>
+              </tr>
+              <tr>
+                <td>Node</td>
+              </tr>
+              <tr>
+                <td rowspan="2" class="columna-categoria">
+                  Hobbies & Pasiones
+                </td>
+                <td>Ilustración</td>
+              </tr>
+              <tr>
+                <td>Acrobacia aerea</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <!-- SECCION CONTACTO -->
+      <section id="contacto" class="seccion-contacto">
+        <div class="formulario-contenedor borde-dibujado">
+          <h2 class="titulo-seccion">HABLEMOS</h2>
+          <form class="formulario-vintage">
+            <div class="fila-input">
+              <div class="grupo-input">
+                <label for="nombre">Nombre</label>
+                <input
+                  type="text"
+                  id="nombre"
+                  name="nombre"
+                  placeholder="Tu Nombre"
+                  required
+                />
+              </div>
+              <div class="grupo-input">
+                <label for="apellido">Apellido</label>
+                <input
+                  type="text"
+                  id="apellido"
+                  name="apellido"
+                  placeholder="Tu Apellido"
+                  required
+                />
+              </div>
+            </div>
+            <div class="grupo-input">
+              <label for="email">Correo Electrónico</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="ejemplo@correo.com"
+                required
+              />
+            </div>
+            <div class="grupo-input">
+              <label for="telefono">Teléfono</label>
+              <input
+                type="tel"
+                id="telefono"
+                name="telefono"
+                placeholder="Cod. área + número"
+                required
+              />
+            </div>
+            <!-- TODO: Conectar a una API para envio de mails. Ahora el boton no cumple ninguna funcion-->
+            <button type="submit" class="boton-primario">
+              ¡ENVIAR MENSAJE!
+            </button>
+            <p class="parrafo-vintage">Nota: Esto es un simulacro.</p>
+          </form>
+        </div>
+      </section>
+      <!-- SECCION PELICULAS -->
+      <section id="peliculas" class="seccion-peliculas">
+        <h2 class="titulo-seccion">INSPIRACIÓN CINEMATOGRÁFICA</h2>
+        <div class="grilla-peliculas">
+          <article class="poster-peli">
+            <img src="img/inception.jpg" alt="Poster Inception" />
+            <div class="info-peli">
+              <h4>INCEPTION</h4>
+              <p>
+                Efectos visuales fascinantes y un final que te deja pensando.
+              </p>
+            </div>
+          </article>
+          <article class="poster-peli">
+            <img src="img/parasite.webp" alt="Poster Parasite" />
+            <div class="info-peli">
+              <h4>PARASITE</h4>
+              <p>Crítica social y humor negro magistral.</p>
+            </div>
+          </article>
+          <article class="poster-peli">
+            <img src="img/spirit-away.webp" alt="Poster Chihiro" />
+            <div class="info-peli">
+              <h4>SPIRITED AWAY</h4>
+              <p>Referente de animación e ilustración japonesa.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="pie-pagina">
+      <p class="logo-pie">ANDREA | MI PORTAFOLIO</p>
+      <p class="info-academica">
+        Práctica Formativa Obligatoria 1 | Tecnicatura Superior en Desarrollo de
+        Software
+      </p>
+      <!-- TODO: Agregar links reales a redes -->
+      <nav class="redes-footer">
+        <a href="https://github.com/" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+      </nav>
+    </footer>
+  </body>
+</html>
