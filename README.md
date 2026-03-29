@@ -61,7 +61,7 @@ Como estudiante de la Tecnicatura en Desarrollo de Software, este espacio sirve 
 - [ ] Se han ajustado las dimensiones de imágenes y contenedores utilizando unidades relativas (%, rem, vh).
 - [ ] Se ha implementado al menos una animación o transición (efecto hover).
 - [ ] **Redacta: ¿Qué animación o transición implementaste y por qué consideraste que era adecuada?**
-  > *Respuesta:* Implementé una transición de escala y cambio de color en las tarjetas de proyectos, transición de rotación en las tarjetas de peliculas y animación de rebote y profundidad en botones para mejorar la interactividad, brindando feedback visual al usuario cuando navega por el sitio.
+  > *Respuesta:* Implementé un sistema de revelado cromático y microinteracciones elásticas mediante transiciones de filter: grayscale(1) a color y cambios de escala en las secciones de proyectos y cine, lo cual resulta adecuado para reforzar la estética Rubber-hose aplicada en el sitio y premiar la curiosidad del usuario con dinamismo visual. Asimismo, apliqué animaciones de rebote (squash and stretch) en los botones a través de @keyframes y desplazamientos de box-shadow para brindar un feedback táctil claro que señala los elementos cliqueables.
 
 ### • Consideraciones Adicionales:
 - [ ] El diseño es responsivo y se visualiza correctamente en distintos dispositivos.
